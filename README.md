@@ -219,3 +219,7 @@ The tests use deterministic data, a temporary SQLite database, simulated executi
 ## Safety and limitations
 
 This is an academic simulation. The default path does not submit broker orders. If paper credentials are configured and simulation is disabled in application code, the Alpaca client uses the paper endpoint only. No model, backtest, or simulated result guarantees future performance. Review and test every change before any external paper-account use.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
