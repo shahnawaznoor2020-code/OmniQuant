@@ -4,6 +4,10 @@ OmniQuant is a modular academic trading simulation that combines ten AI, soft-co
 
 For a detailed developer/AI handoff covering module interfaces, data flow, safety behavior, tests, known limits, and continuation guidance, read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md).
 
+## Academic Project Notice
+
+This repository presents an **Artificial Intelligence and Soft Computing (AISC) Mini Project** developed for educational and research purposes. All experiments, validations, and performance demonstrations in this project have been executed **exclusively on historical market datasets and deterministic synthetic simulations**. It has **not** been tested, validated, or deployed on live, real-time, or current market data, and no real-money brokerage execution is performed. The results should not be interpreted as financial advice or as an indicator of live-market performance.
+
 ## Architecture
 
 ```text
